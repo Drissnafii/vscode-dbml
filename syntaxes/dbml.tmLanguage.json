@@ -49,6 +49,9 @@
             },
             {
               "include": "#relationships"
+            },
+            {
+              "include": "#column-attributes"
             }
           ]
         }
@@ -78,6 +81,11 @@
       "comment": "Relationship operators",
       "name": "support.type.dbml",
       "match": "[<>\\-]"
+    },
+    "column-attributes": {
+      "comment": "Column attributes like pk, not null, unique, default, note, etc.",
+      "name": "variable.parameter.dbml",
+      "match": "\\b(pk|not null|unique|increment|default:|note:|delete:|update:)\\b"
     },
     "strings": {
       "patterns": [
