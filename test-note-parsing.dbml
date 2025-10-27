@@ -1,0 +1,13 @@
+Table users {
+  id int [pk]
+  username varchar [not null, unique, note: 'User name']
+  email varchar [note: 'User email address']
+  created_at timestamp [default: now(), note: 'When the user was created']
+}
+
+Table products {
+  id int [pk, increment]
+  name varchar [note: 'Product name']
+  price decimal [note: 'Price in USD']
+  description text [note: 'Product description']
+}
